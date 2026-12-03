@@ -79,6 +79,7 @@ h3 {
   mask-image: linear-gradient(to bottom, rgb(50, 32, 4) 65%, transparent 100%);
 }
 
+
 /* Sombra Escura para dar Leitura ao Texto */
 .hero::before {
   content: '';
@@ -376,7 +377,7 @@ p {
   font-size: 1.2em;
   color:#4a2c2a;
   margin-top: -22px;  /* Puxa o texto para cima */
-  margin-left: -150px;
+  margin-left: -125px;
 }
 
 .bolinha-p2 {
@@ -384,7 +385,7 @@ p {
   font-size: 1.2em;
   color:#4a2c2a;
   margin-top: -22px;  /* Puxa o texto para cima */
-  margin-left: -250px;
+  margin-left: -228px;
 }
 
 .bolinha-p3 {
@@ -392,5 +393,137 @@ p {
   font-size: 1.2em;
   color:#4a2c2a;
   margin-top: -20px;  /* Puxa o texto para cima */
-  margin-left: -96px;
+  margin-left: -74px;
 }
+
+/* --------------------------------------------------------- parte de responsividade ------------------------------------------------------*/
+
+/* =========================================
+   AJUSTES PARA CELULAR E TABLET
+   ========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  /* 1. Ajusta o tamanho dos títulos principais */
+  h1, .overlay h1 {
+    font-size: 3.5em;
+    line-height: 1.1;
+  }
+
+  h2 {
+    font-size: 2.2em;
+    text-align: center;
+    padding: 0 20px;
+    margin-top: 30px;
+  }
+
+  /* 2. Remove a margem de 30% que espremia os textos */
+  p {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 20px;
+    font-size: 1.1em;
+    text-align: left;
+  }
+
+  .card-p, .card-duvidas, .historia p {
+    padding: 0 15px;
+    font-size: 1.05em;
+  }
+
+  /* 3. Tira o desenho da posição fixa para não cobrir o texto */
+  .desenho {
+    position: static;
+    display: block;
+    width: 80%;
+    max-width: 280px;
+    margin: 20px auto;
+  }
+
+  /* 4. Ajusta o banner inicial (Hero) e botões */
+  .hero {
+    height: 85vh;
+  }
+
+  .overlay p {
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .botao {
+    font-size: 1.2em;
+    padding: 12px 24px;
+  }
+
+  /* 5. Centraliza os menus e evita cortes nas bordas */
+  .menu2 {
+    width: 100%;
+    padding: 12px 16px;
+  }
+
+  .menu ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .menu li {
+    margin: 0 8px;
+  }
+
+  .menu a {
+    font-size: 1.1em;
+  }
+
+  /* 6. Adapta os cards (inclusive o card2 de 1400px) */
+  .card {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 10px auto;
+  }
+
+  .card2 {
+    width: 92%;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+    padding: 15px;
+  }
+
+  /* 7. Corrige as bolinhas e legendas da página de dúvidas */
+  .bolinha-azul, .bolinha-branca, .bolinha-preta {
+    margin-left: 20px;
+  }
+
+  .bolinha-p, .bolinha-p2, .bolinha-p3 {
+    margin-left: 50px;
+    margin-top: -22px;
+    padding-right: 20px;
+  }
+
+  /* 8. Ajusta o rodapé */
+  .rodape {
+    margin-top: 50px;
+    text-align: center;
+  }
+
+  .rodape p {
+    text-align: center;
+    font-size: 1.1em;
+  }
+}
+

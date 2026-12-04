@@ -180,7 +180,7 @@ p {
   display: flex;
   justify-content: flex-start; /* Força o conteúdo para a esquerda */
   padding: 16px 24px;         /* Distância das bordas da tela */
-  width: 96.8%;
+  width: 100%;
   background-color: #9e8364; /* cor de fundo do menu */
 }
 

@@ -162,7 +162,7 @@ p {
   width: 500px;
   height: auto;
   top: 1000px;
-  left: 2%;
+  left: -40px;
   z-index: 2;
   margin-right: 4%;
 }

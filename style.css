@@ -174,7 +174,7 @@ p {
 .texto-santa {
   flex: 1;
   min-width: 0;
-  text-align: left;
+  text-align: justify;
 }
 
 /* Remove o recuo de 30% e limitações que empurravam o texto */
@@ -541,7 +541,7 @@ img {
   .texto-santa {
     width: 100%;
   }
-}
+
 
   .overlay p {
     text-align: center;
@@ -642,6 +642,7 @@ img {
   .foto-santa {
     width: 100%;
     max-width: 240px;
+    margin: 0;
   }
 
   .texto-santa,

@@ -324,6 +324,15 @@ p {
   text-align: center;
 }
 
+.card3 {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 1000px;       /* largura */
+  height: 300px;       /* altura */
+}
+
 .card img {
   width: 100%;              /* mantém a largura proporcional */
   height: 200px;            /* altura fixa (opcional) */

@@ -167,8 +167,8 @@ p {
   width: 220px;
   height: auto;
   flex-shrink: 0;          /* não deixa a imagem encolher */
-  margin: 0;
-  margin-top: 30%;
+  margin-top: 20%;
+  margin-right: 5%;
 }
 
 .texto-santa {

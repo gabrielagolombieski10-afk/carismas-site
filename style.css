@@ -124,10 +124,21 @@ p {
   margin-bottom: 24px;
 }
 
-.card-p {
+.card-p2 {
   font-family: 'Raleway', sans-serif;
   font-size: 1.2em;
   color: #333;  
+  text-align: left;
+  max-width: 900px;
+  margin: 0 auto;
+  margin-left: 30%;
+  margin-bottom: 24px;
+}
+
+.card-p {
+  font-family: 'Raleway', sans-serif;
+  font-size: 1.2em;
+  color: #ffffff; 
   text-align: left;
   max-width: 600px;
   margin: 0 auto;
@@ -330,7 +341,7 @@ p {
   overflow: hidden;
   box-shadow: 0 4px 8px rgba(0,0,0,0.2);
   width: 1300px;       /* largura */
-  height: 1000px;       /* altura */
+  height: 1200px;       /* altura */
 }
 
 .card img {

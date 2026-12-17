@@ -154,28 +154,35 @@ p {
 
 
 .bloco-santa {
-  display: flex;           /* coloca os filhos diretos (foto e texto) lado a lado */
+  display: flex;
+  flex-direction: row;     /* força lado a lado: foto à esquerda, texto à direita */
   align-items: flex-start; /* alinha ambos pelo topo */
-  gap: 24px;               /* espaço entre a foto e o texto */
+  gap: 24px;
   max-width: 1000px;
   margin: 40px auto;
   padding: 0 20px;
 }
 
 .foto-santa {
-  width: 220px;            /* largura da foto à esquerda */
-  height: auto;            /* não corta nem estica */
-  flex-shrink: 0;          /* impede a foto de encolher */
+  width: 220px;
+  height: auto;
+  flex-shrink: 0;          /* não deixa a imagem encolher */
+  margin: 0;
 }
 
 .texto-santa {
-  flex: 1;                 /* ocupa o espaço restante à direita */
+  flex: 1;
+  min-width: 0;
+  text-align: left;
 }
 
-/* Zera o recuo de 30% apenas nos parágrafos desse bloco */
+/* Remove o recuo de 30% e limitações que empurravam o texto */
+.texto-santa h2,
 .texto-santa p {
   margin-left: 0;
-  max-width: none;
+  margin-right: 0;
+  max-width: 100%;
+  text-align: left;
 }
 
 
@@ -625,7 +632,7 @@ img {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 600px) {
   .bloco-santa {
     flex-direction: column;
     align-items: center;
@@ -633,5 +640,13 @@ img {
 
   .foto-santa {
     width: 100%;
-    max-width: 260px;
+    max-width: 240px;
   }
+
+  .texto-santa,
+  .texto-santa h2,
+  .texto-santa p {
+    width: 100%;
+    text-align: left;
+  }
+}

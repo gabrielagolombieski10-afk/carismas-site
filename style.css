@@ -127,7 +127,7 @@ p {
 .card-p2 {
   font-family: 'Raleway', sans-serif;
   font-size: 1.2em;
-  color: #333;  
+  color: #ffffff; 
   text-align: left;
   max-width: 900px;
   margin: 0 auto;
@@ -138,7 +138,7 @@ p {
 .card-p {
   font-family: 'Raleway', sans-serif;
   font-size: 1.2em;
-  color: #ffffff; 
+  color: #333; 
   text-align: left;
   max-width: 600px;
   margin: 0 auto;

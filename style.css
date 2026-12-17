@@ -185,7 +185,6 @@ p {
   flex-shrink: 0;
   left: 20px;
   bottom: 20px;
-  width: 220px;
   height: auto;       /* mantém a proporção original sem cortar */
   z-index: 10;
 }

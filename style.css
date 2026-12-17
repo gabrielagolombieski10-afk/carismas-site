@@ -180,12 +180,9 @@ p {
 }
 
 .foto-canto {
-  position: fixed;
-  left: 20px;
-  bottom: 20px;
-  width: 220px;
-  height: auto;       /* mantém a proporção original sem cortar */
-  z-index: 10;
+  width: 240px;            /* largura desejada para a foto */
+  height: auto;            /* mantém a proporção original sem cortar */
+  flex-shrink: 0;
 }
 
 .botao_seta {

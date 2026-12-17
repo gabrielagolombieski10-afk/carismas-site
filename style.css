@@ -179,6 +179,15 @@ p {
   margin-right: 4%;
 }
 
+.img santa-teresinha {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  width: 220px;
+  height: auto;       /* mantém a proporção original sem cortar */
+  z-index: 10;
+}
+
 .botao_seta {
   display: flex;
   justify-content: flex-start; /* Alinha o conteúdo totalmente à esquerda */

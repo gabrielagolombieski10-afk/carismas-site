@@ -341,7 +341,7 @@ p {
   overflow: hidden;
   box-shadow: 0 4px 8px rgba(0,0,0,0.2);
   width: 1300px;       /* largura */
-  height: 1200px;       /* altura */
+  height: 500px;       /* altura */
 }
 
 .card img {
@@ -545,6 +545,14 @@ img {
     height: auto;
     margin: 15px auto;
     padding: 15px;
+  }
+
+  .card3 {
+  width: 92%;
+  background: #9e8364;
+  padding: 15px;
+  max-width: 100%;       /* largura */
+  height: auto;       /* altura */
   }
 
   .bolinha-azul, .bolinha-branca, .bolinha-preta {

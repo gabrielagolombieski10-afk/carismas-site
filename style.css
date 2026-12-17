@@ -523,6 +523,10 @@ img {
     margin: 20px auto;
   }
 
+  .foto-santa {
+    width: 100%;             /* deixa a foto se adaptar à largura do celular */
+    max-width: 260px;
+
   .overlay p {
     text-align: center;
     padding: 0 10px;

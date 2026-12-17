@@ -124,18 +124,6 @@ p {
   margin-bottom: 24px;
 }
 
-.card-p2 {
-  font-family: 'Raleway', sans-serif;
-  font-size: 1.2em;
-  color: #ffffff; 
-  text-align: left;
-  max-width: 900px;
-  margin: 0 auto;
-  margin-left: 30%;
-  margin-bottom: 24px;
-  flex: 1;
-}
-
 .card-p {
   font-family: 'Raleway', sans-serif;
   font-size: 1.2em;
@@ -165,9 +153,33 @@ p {
 
 
 
-.santo {
-  margin: 20px 0;
+.bloco-santa {
+  display: flex;           /* coloca os filhos diretos (foto e texto) lado a lado */
+  align-items: flex-start; /* alinha ambos pelo topo */
+  gap: 24px;               /* espaço entre a foto e o texto */
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
 }
+
+.foto-santa {
+  width: 220px;            /* largura da foto à esquerda */
+  height: auto;            /* não corta nem estica */
+  flex-shrink: 0;          /* impede a foto de encolher */
+}
+
+.texto-santa {
+  flex: 1;                 /* ocupa o espaço restante à direita */
+}
+
+/* Zera o recuo de 30% apenas nos parágrafos desse bloco */
+.texto-santa p {
+  margin-left: 0;
+  max-width: none;
+}
+
+
+
 
 .desenho {
   position: absolute;
@@ -177,16 +189,6 @@ p {
   left: -40px;
   z-index: 2;
   margin-right: 4%;
-}
-
-.foto-canto {
-  width: 240px;            /* largura desejada para a foto */
-  height: auto;            /* mantém a proporção original sem cortar */
-  flex-shrink: 0;
-  left: 20px;
-  bottom: 20px;
-  height: auto;       /* mantém a proporção original sem cortar */
-  z-index: 10;
 }
 
 .botao_seta {
@@ -527,10 +529,11 @@ img {
     margin: 20px auto;
   }
 
-  .foto-santa {
-    width: 100%;             /* deixa a foto se adaptar à largura do celular */
-    max-width: 260px;
+
+  .texto-santa {
+    width: 100%;
   }
+}
 
   .overlay p {
     text-align: center;
@@ -622,3 +625,13 @@ img {
   }
 }
 
+@media (max-width: 768px) {
+  .bloco-santa {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .foto-santa {
+    width: 100%;
+    max-width: 260px;
+  }

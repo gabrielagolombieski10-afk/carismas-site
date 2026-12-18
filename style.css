@@ -164,7 +164,7 @@ p {
 }
 
 .foto-santa {
-  width: 220px;
+  width: 300px;
   height: auto;
   flex-shrink: 0;          /* não deixa a imagem encolher */
   margin-top: 20%;
